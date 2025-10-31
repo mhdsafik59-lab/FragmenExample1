@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FragmentExample1</string>
+    <string name="learn_android_programming">Learn Android Programming</string>
+    <string name="learn_android_programming_with_kotlin">Learn Android Programming with Kotlin</string>
+    <string name="minimum_android_programming">Minimum Android Programming</string>
+    <string name="description">Ini adalah deskripsi teks…</string>
+
+    <!-- Tambahkan ini -->
+    <string-array name="book_descriptions">
+        <item>Belajar dasar-dasar pemrograman Android menggunakan Kotlin.</item>
+        <item>Panduan lengkap membuat aplikasi Android modern dengan Fragment dan ViewBinding.</item>
+        <item>Pelajari cara membuat UI responsif menggunakan ConstraintLayout.</item>
+        <item>Implementasi RecyclerView dan Adapter untuk menampilkan daftar data.</item>
+        <item>Pemahaman mendalam tentang siklus hidup Activity dan Fragment.</item>
+    </string-array>
+</resources>
